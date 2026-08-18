@@ -1,0 +1,11 @@
+{
+  "app_title": "Smart Budget Tracker",
+  "budget_warning": "Budget Warning",
+  "warning_msg": "Warning: You have spent {}% of your total budget!",
+  "remaining": "Remaining: {} EGP",
+  "spent_msg": "You have spent {}% of your budget so far.",
+  "ok": "OK",
+  "no_notifications": "No new notifications"
+}
+
+
